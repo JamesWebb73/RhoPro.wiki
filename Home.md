@@ -1,3 +1,11 @@
-# Welcome to the AeroLogger wiki!
+# Welcome to AeroLogger
 
-More to follow, obviously. 
+##The purpose of AeroLogger is:
+*An opportunity to learn the .Net Micro Framework
+*Re-learn some hardware skills
+*measure real world wind speed and direction experienced by a cyclist
+*Improve data quality for use in drag estimation for a bicycle and rider. 
+
+
+
+
