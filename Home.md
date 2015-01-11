@@ -1,10 +1,11 @@
 # Welcome to AeroLogger
 
 ##The purpose of AeroLogger is:
-* An opportunity to learn the .Net Micro Framework
-* Learn some other embedded programming 
-* Re-learn some hardware skills (although that's not part of this repo, obviously)
-* Leasure real world wind speed and direction experienced by a cyclist
+* An opportunity to learn the .Net Micro Framework.
+* Learn some other C embedded programming.
+* Re-learn some hardware skills (although that's not part of the repo, obviously).
+* Measure real world wind speed and direction experienced by a cyclist.
+* Compare measurements to formal weather observations to validate and inform prediction of likely conditions from forecasts.
 * Improve data quality for use in drag estimation for a bicycle and rider. 
 
 ##Major deliverables:
