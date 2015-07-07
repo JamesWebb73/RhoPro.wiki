@@ -1,7 +1,6 @@
-# Welcome to AeroLogger
+# Welcome to Rho Pro
 
-##The purpose of AeroLogger is:
-* An opportunity to learn the .Net Micro Framework.
+##The purpose of Rho Pro is:
 * Learn some other C embedded programming.
 * Re-learn some hardware skills (although that's not part of the repo, obviously).
 * Measure real world wind speed and direction experienced by a cyclist.
